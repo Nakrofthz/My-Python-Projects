@@ -1,0 +1,282 @@
+[
+  {
+    "nome": "Cereal de Chocolate",
+    "custo_atual": 2.89,
+    "custo_medio": 2.89,
+    "custo_mercado": 5.98,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor cereal de chocolate" 
+  },
+  {
+    "nome": "Pão de Forma",
+    "custo_atual": 0.99,
+    "custo_medio": 0.99,
+    "custo_mercado": 3.96,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor pão de forma"
+  },  
+  {
+    "nome": "Farinha de Trigo",
+    "custo_atual": 0.79,  
+    "custo_medio": 0.79,
+    "custo_mercado": 3.71,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor farinha de trigo"
+  },
+  {
+    "nome": "Óleo de Soja",
+    "custo_atual": 1.50,
+    "custo_medio": 1.50,
+    "custo_mercado": 4.50,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor óleo de soja"
+  },
+  {
+    "nome": "Macarrão",
+    "custo_atual": 0.99,
+    "custo_medio": 0.99,
+    "custo_mercado": 3.15,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor macarrão"
+  },
+  {
+    "nome": "Açucar Cristal",
+    "custo_atual": 1.15,
+    "custo_medio": 1.15,
+    "custo_mercado": 4.83,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor açucar cristal"
+  },
+  {
+    "nome": "Água Mineral",
+    "custo_atual": 0.99,
+    "custo_medio": 0.99,
+    "custo_mercado": 2.66,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor água mineral"
+  },
+  {
+    "nome": "Queijo",
+    "custo_atual": 2.09,
+    "custo_medio": 2.09,
+    "custo_mercado": 3.97,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor queijo"
+  },
+  {
+    "nome": "Café",
+    "custo_atual": 6.99,
+    "custo_medio": 6.99,
+    "custo_mercado": 10.48,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor café"
+  },
+  {
+    "nome": "Ovos",
+    "custo_atual": 1.99,
+    "custo_medio": 1.99,
+    "custo_mercado": 3.98, 
+    "categoria": "Alimentos",
+    "observacoes": "O melhor ovo"
+  },
+  {
+    "nome": "Leite",
+    "custo_atual": 0.75,
+    "custo_medio": 0.75,
+    "custo_mercado": 2.40,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor leite"
+  },
+  {
+    "nome": "Chá preto",
+    "custo_atual": 2.75,
+    "custo_medio": 2.75,
+    "custo_mercado": 5.78,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor chá preto"
+  },
+  {
+    "nome": "Manteiga de Amendoim",
+    "custo_atual": 2.95,
+    "custo_medio": 2.95,
+    "custo_mercado": 5.40,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor manteiga de amendoim"
+  },
+  {
+    "nome": "Farinha de Trigo Premium",
+    "custo_atual": 3.99,
+    "custo_medio": 3.99,
+    "custo_mercado": 6.78,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor farinha de trigo premium"
+  },
+  {
+    "nome": "Azeite de Oliva",
+    "custo_atual": 2.99,
+    "custo_medio": 2.99,
+    "custo_mercado": 5.68,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor azeite de oliva"
+  },
+  {
+    "nome": "Arroz Tipo 1",
+    "custo_atual": 3.95,
+    "custo_medio": 3.95,
+    "custo_mercado": 6.91,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor arroz tipo 1"
+  },
+  {
+    "nome": "Sal",
+    "custo_atual": 0.75,
+    "custo_medio": 0.75,
+    "custo_mercado": 2.17,  
+    "categoria": "Alimentos",
+    "observacoes": "A melhor sal"
+  },
+  {
+    "nome": "Suco de Laranja",
+    "custo_atual": 0.93,
+    "custo_medio": 0.93,
+    "custo_mercado": 3.07,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor suco de laranja"
+  },
+  {
+    "nome": "Coca-Cola",
+    "custo_atual": 0.45,
+    "custo_medio": 0.45,
+    "custo_mercado": 2.30,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor coca-cola"
+  },
+  {
+    "nome": "Sprite",
+    "custo_atual": 0.79,
+    "custo_medio": 0.79,
+    "custo_mercado": 3.16,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor sprite"
+  },
+  {
+    "nome": "Suco de Maçã",
+    "custo_atual": 1.00,
+    "custo_medio": 1.00,
+    "custo_mercado": 3.37,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor suco de maçã"
+  },
+  {
+    "nome": "Fardo de 6 Leites",
+    "custo_atual": 3.00,
+    "custo_medio": 3.00,
+    "custo_mercado": 9.00,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor fardo de 6 leites"
+  },
+  {
+    "nome": "Coca-Cola Zero",
+    "custo_atual": 0.33,
+    "custo_medio": 0.33,
+    "custo_mercado": 1.75,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor coca-cola zero"
+  },
+  {
+    "nome": "Bolo de Creme",
+    "custo_atual": 0.75,
+    "custo_medio": 0.75,
+    "custo_mercado": 2.10,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor bolo de creme"
+  },
+  {
+    "nome": "Bolo de Chocolate",
+    "custo_atual": 2.10,
+    "custo_medio": 2.10,
+    "custo_mercado": 4.20,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor bolo de chocolate"
+  },
+  {
+    "nome": "Bala Fini",
+    "custo_atual": 1.99,
+    "custo_medio": 1.99,
+    "custo_mercado": 4.18,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor bala fina"
+  },
+  {
+    "nome": "Cereal de Açucar",
+    "custo_atual": 2.50,
+    "custo_medio": 2.50,
+    "custo_mercado": 5.70,
+    "categoria": "Alimentos",
+    "observacoes": "A melhor cereal de açucar"
+  },
+  {
+    "nome": "Barra de Chocolate",
+    "custo_atual": 1.78,
+    "custo_medio": 1.78,
+    "custo_mercado": 3.90,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor barra de chocolate"
+  },
+  {
+    "nome": "Iogurte",
+    "custo_atual": 0.89,
+    "custo_medio": 0.89,
+    "custo_mercado": 2.00,
+    "categoria": "Alimentos",
+    "observacoes": "O melhor iogurte"
+  },
+  {
+    "nome": "Água Sanitária",
+    "custo_atual": 2.20,
+    "custo_medio": 2.20,
+    "custo_mercado": 4.75,
+    "categoria": "Limpeza",
+    "observacoes": "O melhor água sanitária"
+  },
+  {
+    "nome": "Limpa Vidros",
+    "custo_atual": 1.65,
+    "custo_medio": 1.65,
+    "custo_mercado": 3.05,
+    "categoria": "Limpeza",
+    "observacoes": "O melhor limpa vidros"
+  },
+  {
+    "nome": "Tablete de Lavar Louça",
+    "custo_atual": 13.25,
+    "custo_medio": 13.25,
+    "custo_mercado": 20.50,
+    "categoria": "Limpeza",
+    "observacoes": "O melhor tablete de lavar louça"
+  },
+  {
+    "nome": "Sabão liquido",
+    "custo_atual": 0.75,
+    "custo_medio": 0.75,
+    "custo_mercado": 2.10,
+    "categoria": "Limpeza",
+    "observacoes": "O melhor sabão liquido"
+  },
+  {
+    "nome": "Shampoo",
+    "custo_atual": 3.67,
+    "custo_medio": 3.67,
+    "custo_mercado": 6.06,
+    "categoria": "Limpeza",
+    "observacoes": "O melhor shampoo"
+  },
+  {
+    "nome": "Papel Higiênico",
+    "custo_atual": 10.27,
+    "custo_medio": 10.27,
+    "custo_mercado": 15.41,
+    "categoria": "Limpeza",
+    "observacoes": "O melhor papel higiênico"
+  } 
+] 
